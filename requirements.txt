@@ -1,0 +1,14 @@
+# PDF Processing
+PyMuPDF==1.26.7
+
+# AI/LLM APIs
+google-generativeai==0.8.6
+openai==2.14.0
+ollama==0.6.1
+
+# Web Scraping
+requests==2.31.0
+beautifulsoup4==4.12.2
+
+# Environment Variables
+python-dotenv==1.0.0
